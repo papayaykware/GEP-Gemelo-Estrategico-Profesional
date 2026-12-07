@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Semáforo de ofertas de empleo</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--txt:#14181f;--mut:#4a5360;--bd:#c9ced6;--g:#1f9d4d;--y:#e3a600;--r:#d6322e;--btn:#1d4ed8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10141a;--card:#1a2029;--txt:#f1f3f6;--mut:#aab3c0;--bd:#394250;--btn:#6b94ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10141a;--card:#1a2029;--txt:#f1f3f6;--mut:#aab3c0;--bd:#394250;--btn:#6b94ff;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:22px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+main{max-width:640px;margin:0 auto;padding:16px}
+h1{font-size:28px;text-align:center;text-transform:uppercase;margin:8px 0 4px}
+.sub{text-align:center;color:var(--mut);margin:0 0 16px;font-size:20px}
+.card{background:var(--card);border:2px solid var(--bd);border-radius:16px;padding:18px;margin-bottom:16px}
+.step{font-weight:800;text-transform:uppercase;color:var(--mut);font-size:18px}
+textarea{width:100%;min-height:120px;font:inherit;font-size:20px;padding:12px;border:2px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--txt);resize:vertical}
+button{font:inherit;font-weight:800;text-transform:uppercase;border:0;border-radius:14px;padding:16px 20px;cursor:pointer;width:100%;color:#fff;background:var(--btn)}
+button.sec{background:transparent;color:var(--btn);border:2px solid var(--btn)}
+.q{font-size:30px;font-weight:800;text-align:center;text-transform:uppercase;margin:10px 0}
+.pic{font-size:72px;text-align:center;line-height:1}
+.hint{color:var(--mut);text-align:center;font-size:20px;margin:0 0 14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.yes{background:var(--g)}.no{background:var(--r)}
+.dots{display:flex;gap:8px;justify-content:center;margin:6px 0 10px}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--bd)}.dot.on{background:var(--btn)}
+.light{width:150px;margin:0 auto 12px;background:#222;border-radius:24px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.lamp{height:34px;border-radius:50%;background:#444;opacity:.35}
+.lamp.on.r{background:var(--r);opacity:1}.lamp.on.y{background:var(--y);opacity:1}.lamp.on.g{background:var(--g);opacity:1}
+.res{font-size:34px;font-weight:900;text-align:center;text-transform:uppercase;margin:6px 0}
+.res.r{color:var(--r)}.res.y{color:var(--y)}.res.g{color:var(--g)}
+ul{padding-left:26px;margin:8px 0}li{margin:8px 0}
+.warn{border-color:var(--y)}
+.small{font-size:18px;color:var(--mut)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1>🚦 ¿Es de fiar esta oferta?</h1>
+<p class="sub">Compruébalo antes de contestar</p>
+
+<section id="s1" class="card">
+  <div class="step">Paso 1</div>
+  <p><b>PEGA AQUÍ</b> el enlace o el texto de la oferta. Si no puedes, pasa al siguiente paso.</p>
+  <textarea id="txt" placeholder="Pega aquí la oferta…"></textarea>
+  <p></p>
+  <button id="go">Empezar ➜</button>
+</section>
+
+<section id="s2" class="card" hidden>
+  <div class="dots" id="dots"></div>
+  <div class="pic" id="pic"></div>
+  <div class="q" id="q"></div>
+  <p class="hint" id="hint"></p>
+  <div class="row">
+    <button class="yes" id="bYes">✔ Sí</button>
+    <button class="no" id="bNo">✘ No</button>
+  </div>
+  <p></p>
+  <button class="sec" id="bBack">⬅ Volver</button>
+</section>
+
+<section id="s3" hidden>
+  <div class="card">
+    <div class="light"><div class="lamp r" id="lr"></div><div class="lamp y" id="ly"></div><div class="lamp g" id="lg"></div></div>
+    <div class="res" id="res"></div>
+    <p id="msg" style="text-align:center;font-weight:700"></p>
+  </div>
+  <div class="card" id="whyCard">
+    <div class="step">Por qué</div>
+    <ul id="why"></ul>
+  </div>
+  <div class="card warn">
+    <div class="step">Siempre</div>
+    <ul>
+      <li>👩‍🏫 <b>ENSEÑA LA OFERTA A TU TUTOR</b> antes de contestar.</li>
+      <li>🚫 <b>NO PAGUES</b> nada para conseguir un trabajo.</li>
+      <li>📞 ¿Dudas? Llama al <b>017</b> (INCIBE). Es gratis.</li>
+    </ul>
+    <p class="small">Esta herramienta ayuda, pero no es perfecta. Un semáforo verde NO es una garantía.</p>
+  </div>
+  <button id="again">↺ Comprobar otra oferta</button>
+</section>
+</main>
+
+<script>
+var QS=[
+ {pic:"💶",q:"¿Te piden dinero?",hint:"Por un curso, un uniforme, material o «gestión».",bad:"yes",lvl:"r",why:"TE PIDEN DINERO. Un trabajo de verdad nunca te pide pagar."},
+ {pic:"🏦",q:"¿Te piden datos del banco?",hint:"Número de cuenta, tarjeta, clave o códigos que te llegan al móvil.",bad:"yes",lvl:"r",why:"TE PIDEN DATOS DEL BANCO. Nunca los des para conseguir un trabajo."},
+ {pic:"🏢",q:"¿Puedes encontrar la empresa en su web oficial?",hint:"Búscala en Google. Mira si tiene web, dirección y teléfono.",bad:"no",lvl:"y",why:"NO HAS PODIDO COMPROBAR LA EMPRESA. Pregunta a tu tutor."}
+];
+var RED=/(transferencia|ingres[ao]|pag[ao]\s+(inicial|previo|por adelantado)|abonar|deposit|tasa|cuota|n[uú]mero de cuenta|iban|tarjeta|contrase[ñn]a|clave|bizum|criptomoned|bitcoin|gift ?card|tarjeta regalo|western union)/i;
+var YEL=/(whatsapp|telegram|urgente|sin experiencia|sin requisitos|desde casa|trabaja desde casa|ganar? (hasta )?\d|\d+\s*(€|euros)\s*(al|por)\s*(d[ií]a|hora)|dinero f[aá]cil|solo hoy|[uú]ltimas plazas|bit\.ly|tinyurl|cutt\.ly)/i;
+var i=0,ans=[],text="";
+function $(id){return document.getElementById(id)}
+function show(id){["s1","s2","s3"].forEach(function(s){$(s).hidden=(s!==id)});window.scrollTo(0,0)}
+function ask(){
+  var q=QS[i];
+  $("pic").textContent=q.pic;$("q").textContent=q.q;$("hint").textContent=q.hint;
+  $("dots").innerHTML=QS.map(function(_,k){return '<span class="dot'+(k<=i?' on':'')+'"></span>'}).join("");
+  $("bBack").hidden=false;
+}
+function answer(v){ans[i]=v;i++;if(i<QS.length){ask()}else{finish()}}
+function finish(){
+  var level="g",why=[],low=text.toLowerCase();
+  QS.forEach(function(q,k){
+    if(ans[k]===q.bad){why.push(q.why);if(q.lvl==="r")level="r";else if(level!=="r")level="y"}
+  });
+  if(text.trim()){
+    if(RED.test(text)){why.push("EN EL TEXTO HAY PALABRAS DE DINERO O BANCO (por ejemplo: pago, transferencia, cuenta, tarjeta).");level="r"}
+    if(YEL.test(text)){why.push("EN EL TEXTO HAY SEÑALES SOSPECHOSAS (por ejemplo: «urgente», «sin experiencia», sueldo muy alto, solo WhatsApp o enlace acortado).");if(level==="g")level="y"}
+  }
+  var map={
+    r:{t:"🔴 PELIGRO",m:"NO CONTESTES. NO PAGUES. NO DES TUS DATOS. Enséñaselo a tu tutor."},
+    y:{t:"🟡 CUIDADO",m:"NO CONTESTES TODAVÍA. Antes, enséñasela a tu tutor."},
+    g:{t:"🟢 SIN SEÑALES DE ALARMA",m:"No he visto señales malas. Aun así, enséñasela a tu tutor antes de contestar."}
+  };
+  $("lr").classList.toggle("on",level==="r");$("ly").classList.toggle("on",level==="y");$("lg").classList.toggle("on",level==="g");
+  $("res").textContent=map[level].t;$("res").className="res "+level;$("msg").textContent=map[level].m;
+  if(!why.length)why.push("HAS RESPONDIDO QUE NO TE PIDEN DINERO NI DATOS DEL BANCO Y QUE LA EMPRESA EXISTE.");
+  $("why").innerHTML=why.map(function(w){var li=document.createElement("li");li.textContent=w;return li.outerHTML}).join("");
+  show("s3");
+}
+$("go").onclick=function(){text=$("txt").value;i=0;ans=[];ask();show("s2")};
+$("bYes").onclick=function(){answer("yes")};
+$("bNo").onclick=function(){answer("no")};
+$("bBack").onclick=function(){if(i>0){i--;ask()}else{show("s1")}};
+$("again").onclick=function(){$("txt").value="";text="";i=0;ans=[];show("s1")};
+</script>
+</body>
+</html>
