@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si utilizas o referencias este repositorio, cita el proyecto y su autor."
+title: "GEP — Gemelo Estratégico Profesional"
+authors:
+  - family-names: "Ciborro Granados"
+    given-names: "Francisco Javier"
+    alias: "Javi Ciborro"
+version: "3.0"
+date-released: "2026-12-12"
+url: "https://github.com/papayaykware/GEP-Gemelo-Estrategico-Profesional"
