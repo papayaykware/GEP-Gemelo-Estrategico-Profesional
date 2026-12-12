@@ -1,85 +1,140 @@
 # GEP — Gemelo Estratégico Profesional
 
-**Javi Ciborro · Versión 1.0 · 17/11/2026**
+**Javi Ciborro · Versión 3.0 · 12/12/2026**
 
 > Aprender · Investigar · Crear · Compartir
 
+El Gemelo Estratégico Profesional (GEP) organiza la identidad, experiencia, competencias, evidencias y proyectos de **Javi Ciborro** en un sistema documental coherente y actualizable. No es una titulación ni una certificación: es una arquitectura de presentación profesional y trazabilidad.
 
-## Identidad y posicionamiento
+## Índice
+- [Identidad y propuesta de valor](#identidad-y-propuesta-de-valor)
+- [Perfil profesional](#perfil-profesional)
+- [Experiencia](#experiencia)
+- [Formación y acreditaciones](#formación-y-acreditaciones)
+- [FEM: diseño y gestión de acciones formativas](#fem-diseño-y-gestión-de-acciones-formativas)
+- [Áreas de competencia](#áreas-de-competencia)
+- [Proyectos](#proyectos)
+- [Presencia digital](#presencia-digital)
+- [Documentación del GEP](#documentación-del-gep)
+- [Criterios de evidencia y publicación](#criterios-de-evidencia-y-publicación)
 
-- Javi Ciborro — Formación · Investigación · Tecnología · Innovación social
-- Propuesta de valor: integrar experiencia organizativa, diseño formativo, pensamiento sistémico e inteligencia artificial para estructurar proyectos y desarrollar soluciones aplicadas en educación, tecnología e inclusión.
-- Tagline: Aprender · Investigar · Crear · Compartir.
+## Identidad y propuesta de valor
+- **Nombre público:** Javi Ciborro.
+- **Nombre documental:** Francisco Javier Ciborro Granados.
+- **Descriptor:** Formación · Diseño instruccional · IA aplicada · Inclusión sociolaboral · Innovación.
+- **Propuesta de valor:** conectar experiencia organizativa, diseño formativo y pensamiento sistémico con herramientas digitales e inteligencia artificial para convertir necesidades complejas en procesos, recursos y prototipos documentados y evaluables.
+- **Lema:** Aprender · Investigar · Crear · Compartir.
 
-## Biografía profesional
+## Perfil profesional
+Profesional con veinte años de experiencia en gestión administrativa, documental y de personal en el Ministerio de Defensa (2003–2023). Después, ha orientado su desarrollo hacia la formación para el empleo, el diseño de recursos didácticos, la inteligencia artificial aplicada, la alfabetización digital y la inclusión sociolaboral.
 
-- Profesional con trayectoria de veinte años en el Ministerio de Defensa (2003–2023), principalmente en funciones administrativas y de gestión de personal en la S1 del Batallón de Zapadores XVI. Experiencia en gestión documental, procedimientos, sistemas de información de personal, coordinación administrativa y apoyo a mandos.
-- En la etapa posterior ha orientado su desarrollo hacia la formación, la innovación educativa, la inteligencia artificial, la investigación interdisciplinar y la inclusión sociolaboral. Su trabajo combina aprendizaje continuo, diseño de proyectos, análisis crítico y producción de recursos técnicos y divulgativos.
-- Desarrolla líneas propias como METFI, TAE y CPEA, además de proyectos de innovación educativa y herramientas de orientación tecnoprofesional. Estas líneas se presentan como marcos de investigación y desarrollo propios, diferenciando hipótesis, prototipos y resultados efectivamente validados.
+La trayectoria integra experiencia organizativa, formación docente de nivel 3 superada (SSCE0110, 420 horas), formación en inserción sociolaboral y experiencia práctica en el diseño y preparación de recursos para acciones formativas. En paralelo, desarrolla proyectos propios de orientación tecnoprofesional, educación adaptativa e investigación humano–IA.
 
-## Experiencia profesional
+## Experiencia
 
-- Ministerio de Defensa — Ejército de Tierra | Cabo S1, Batallón de Zapadores XVI | 29/09/2003–05/07/2023
-- Funciones descritas en el CV: gestión administrativa y documental de personal; aplicación de normativa y procedimientos; utilización de SIPERDEF, SIPEROPS y SIMENDEF; elaboración de informes; apoyo administrativo a mandos; coordinación y resolución de incidencias.
-- Docencia interna en las FAS: preparación de personal para pruebas de ascenso a cabo y apoyo formativo en contenidos administrativos. Esta experiencia se declara como actividad formativa no formal; no se atribuyen horas docentes acreditadas.
+### Ministerio de Defensa · Ejército de Tierra
+**Cabo S1 · Batallón de Zapadores XVI · 29/09/2003–05/07/2023**
+- Gestión administrativa y documental de personal y procedimientos internos.
+- Utilización de SIPERDEF, SIPEROPS y SIMENDEF; elaboración de informes y apoyo administrativo a mandos.
+- Coordinación de tareas, priorización, resolución de incidencias y tratamiento riguroso de información.
+- Apoyo formativo interno a personal militar para la preparación de pruebas de ascenso a cabo. Actividad no formal; no se atribuyen horas docentes acreditadas.
 
-## Formación y acreditaciones destacadas
+### Fundación Sonsoles Soriano
+**Prácticas y actividades de apoyo en inserción sociolaboral · noviembre–diciembre de 2026**
+- Apoyo en talleres y acciones de orientación para el empleo.
+- Asesoramiento sobre vacantes publicadas y explicación de requisitos de acceso.
+- Acompañamiento al Servicio Canario de Empleo y apoyo a la búsqueda activa.
+- Apoyo individualizado al aprendizaje, cursos en línea, refuerzo didáctico y recursos digitales para la empleabilidad.
+- Apoyo en envío de currículos, canales de empleo y participación en encuentros y procesos de selección.
 
-- Certificado Profesional de Inserción Sociolaboral de Personas con Discapacidad (5SSCG0109), 16/06/2026–01/10/2026, según CV Europass. Prácticas formativas en Fundación Sonsoles Soriano previstas para noviembre de 2026; completar estado y fechas al cierre.
-- Habilitación docente para grados A, B y C de Formación Profesional, 28/05/2026 (dato previamente compartido; incorporar entidad, denominación oficial y acreditación documental en la versión final).
-- IBM SkillsBuild: Customer Engagement Fundamentals (15 h, 10/10/2026); Project Management Fundamentals (7 h, 11/09/2026); Lifelong Professional Skills (9 h, 07/09/2026); Data Literacy (5 h, 25/08/2026); Digital Mindset (5 h, 21/08/2026).
-- Formación adicional consignada en Europass: Agente de Desarrollo Turístico (SEXPE, 2002); diseño e ilustración digital (SEXPE, 2001); Bachiller (1997); formación complementaria en metabolismo/nutrición (UNIMETAB, 2022). Revisar denominaciones y pertinencia según candidatura.
+### CEP Formación Acaten 2020, S.L.
+**Formación en Empresa (FEM) · proyecto vinculado a la habilitación docente**
 
-## Proyectos y portfolio
+Durante la FEM se trabajó en el diseño y preparación de recursos para la acción formativa **ADGD0091 – Inteligencia Artificial para Empresas: Transformación Digital Práctica (Nivel 2)**. El alcance documentado incluye diseño instruccional, desarrollo de materiales, instrumentos de evaluación, documentación de gestión y recursos de orientación laboral. La descripción se refiere al trabajo de diseño y preparación; no presupone que la acción completa se impartiera ni que todos los materiales fueran implantados en aula.
 
-- OPEN-CAREER-COACH — conceptualización y desarrollo de un espacio interactivo de orientación tecnoprofesional con modelos de lenguaje, publicado en Hugging Face Spaces: https://huggingface.co/spaces/papayaykware/OPEN-CAREER-COACH
-- CPEA — Coherencia Predictiva Humano–IA en arquitecturas BCI–AGI adaptativas. Línea de investigación y desarrollo; repositorio: https://github.com/papayaykware/Coherencia-Predictiva-Humano-IA-en-Arquitecturas-BCI-AGI-Adaptativas
-- METFI — Modelo Electromagnético Toroidal de Forzamiento Interno. Marco de investigación propio con documentación y simulación; debe presentarse como modelo/hipótesis en desarrollo, no como teoría física validada: https://github.com/papayaykware/METFI
-- TAE — Teoría de Aprendizaje por Excepción. Marco conceptual sobre reorganización del aprendizaje ante estados o eventos excepcionales. Documentar hipótesis, simuladores y criterios de falsación.
-- GCD-EDU — proyecto de diseño educativo adaptativo, con modelización de estados cognitivos, motor de adaptación y simulación reproducible: https://github.com/papayaykware/GCD-EDU
-- Innovación sociolaboral — diseño de recursos digitales y metodologías de orientación, empleabilidad e inclusión de personas con discapacidad.
+## Formación y acreditaciones
 
-## Divulgación y presencia digital
+### SSCE0110 · Habilitación para la docencia en grados A, B y C del Sistema de Formación Profesional
+- Nivel 3 · 420 horas · modalidad presencial.
+- Fechas: 10/02/2026–01/06/2026.
+- Resultado: **SUPERADO**, según extracto de participación y resultado.
+- Centro que figura en el extracto: Proyectos Empresariales Canarios, S.L.
+- Inscripción en el Registro de Diplomas y Acreditaciones FPE: 14/08/2026, n.º 11416.
+- **Alcance documental:** el extracto indica expresamente que no equivale ni sustituye al Certificado Profesional Oficial. No se afirma que el título oficial haya sido expedido.
 
-- Blog Papayaykware: https://papayaykware.blogspot.com/?m=1
-- GitHub: https://github.com/papayaykware
-- X: https://x.com/@papayaykware
-- Telegram proyecto METFI: https://t.me/proyecto_METFI
-- Telegram archivo de artículos: https://t.me/articulospapayaykware
+### 5SSCG0109 · Inserción Sociolaboral de Personas con Discapacidad
+Formación completada el **04/12/2026**, según declaración del titular. La expedición del certificado oficial se encontraba pendiente de finalización administrativa en la última actualización documental. Actualizar este estado cuando se disponga del certificado.
 
-## Competencias
+### Formación complementaria seleccionada
+- SSCE075PO · Formación de Formadores en E-learning · SCE / Grupo Lincea · 2025.
+- Elements of AI · University of Helsinki · 2025.
+- IBM Generative AI Engineering · itinerario completado según declaración del titular; certificados disponibles a solicitud.
+- IBM SkillsBuild (2026): IA y alfabetización digital, gestión de proyectos, diseño centrado en las personas, análisis de datos, gestión de carrera, atención al cliente y competencias profesionales.
+- Formación de Google en IA aplicada a planificación, comunicación, investigación, creación, análisis de datos y desarrollo de aplicaciones · abril de 2026.
+- Formación complementaria en ciberseguridad, accesibilidad digital y gestión del tiempo · 2026.
 
-- Gestión administrativa y documental; gestión de personal; elaboración de informes; ofimática; diseño y coordinación de proyectos; diseño didáctico; alfabetización digital; ingeniería de prompts; uso e integración de modelos de lenguaje; gestión de repositorios Git; redacción técnica y divulgación; pensamiento crítico y sistémico.
-- Las competencias se presentarán con nivel y evidencia asociados. No se utilizarán etiquetas como «experto» o «avanzado» sin una prueba, acreditación o ejemplo demostrable.
+## FEM: diseño y gestión de acciones formativas
+La FEM en CEP Formación Acaten 2020, S.L. amplía el GEP hacia una dimensión aplicada de diseño y gestión de acciones formativas.
 
-## LinkedIn: titular y extracto
+### Proyecto de referencia: ADGD0091
+**Inteligencia Artificial para Empresas: Transformación Digital Práctica · Nivel 2**
 
-- Titular: Formación e Innovación Educativa | Inteligencia Artificial y Tecnologías Emergentes | Investigación Interdisciplinar | Inclusión Sociolaboral
-- Extracto: Me interesa la intersección entre conocimiento, tecnología y desarrollo humano. Mi trayectoria combina experiencia organizativa, formación, investigación interdisciplinar y desarrollo de proyectos de innovación. Trabajo en líneas relacionadas con arquitecturas adaptativas humano–IA, diseño de modelos de aprendizaje, investigación interdisciplinar e innovación digital e inclusión sociolaboral. Me interesa transformar problemas complejos en propuestas estructuradas, metodologías reproducibles y soluciones que puedan evaluarse y mejorarse. Aprender continuamente, cuestionar constructivamente, experimentar con rigor y compartir conocimiento.
+Áreas de trabajo documentadas:
+1. **Ecosistema formativo:** estructuración de contenidos, secuencia didáctica y recursos para el desarrollo de la acción.
+2. **Materiales didácticos:** siete manuales/documentos sobre fundamentos de IA, ingeniería de prompts, ChatGPT, Gemini, NotebookLM, marketing con IA y casos prácticos sectoriales.
+3. **Recursos complementarios:** biblioteca de prompts y guías introductorias para grafos de conocimiento.
+4. **Programación y evaluación:** materiales asociados a los anexos III, IV y V (planificación, programación y evaluación), pruebas objetivas, pruebas prácticas finales de referencia SEPE, rúbricas y estimación de carga horaria para e-learning.
+5. **Gestión documental:** preparación de modelos y recursos de expediente de acción formativa, documentación de referencia SEPE, control de asistencia, cronograma, accesibilidad y ajustes razonables.
+6. **Orientación laboral:** materiales y dinámicas para entrevistas, assessment center, elevator pitch y estrategias de búsqueda de empleo.
+7. **Entorno virtual:** guía de apoyo al alumnado para Moodle 4.5.
 
-## Carta de presentación base
+### Cómo se presenta esta experiencia
+- En CV: síntesis por competencias y resultados de trabajo, bajo el epígrafe **Formación en Empresa (FEM)**.
+- En portfolio: descripción de áreas, productos documentales y alcance.
+- En entrevistas: explicar qué se diseñó, qué se preparó, qué se revisó y qué llegó efectivamente a implantarse.
+- No utilizar «Técnico en Diseño Instruccional» como titulación oficial. Puede describirse como ámbito funcional o conjunto de funciones desarrolladas, sin sugerir una acreditación no obtenida.
 
-- Estimado/a responsable de selección:
-- Me gustaría presentar mi candidatura para colaborar en proyectos relacionados con la formación, la innovación educativa, la transformación digital o la inclusión sociolaboral.
-- Mi trayectoria combina veinte años de experiencia en el Ministerio de Defensa, especialmente en gestión administrativa, documental y de personal, con una etapa posterior de formación y desarrollo de proyectos vinculados a la inteligencia artificial, el aprendizaje y la innovación social.
-- Aporto capacidad organizativa, experiencia en gestión de información, diseño de proyectos, aprendizaje continuo y una orientación práctica hacia la creación de recursos y soluciones. Mantengo además proyectos propios de investigación y desarrollo, que documento y comparto mediante repositorios y publicaciones digitales.
-- Me gustaría ampliar esta información en una entrevista y valorar cómo mi experiencia puede contribuir a los objetivos de su organización.
-- Atentamente,
-Javi Ciborro
+## Áreas de competencia
+| Área | Capacidades y evidencias |
+|---|---|
+| Gestión y coordinación | Gestión administrativa y documental, personal, informes, procedimientos, coordinación y seguimiento. |
+| Diseño instruccional | Secuenciación didáctica, programación, adaptación de materiales, evaluación, rúbricas y diseño de actividades. |
+| Gestión de acciones formativas | Documentación de acción formativa, cronogramas, asistencia, planificación y recursos para entornos e-learning. |
+| IA aplicada y alfabetización digital | IA generativa, ingeniería de prompts, herramientas LLM, guías de uso y casos prácticos. |
+| Inclusión sociolaboral | Orientación, búsqueda activa de empleo, accesibilidad, ajustes razonables y apoyo individualizado. |
+| Innovación y desarrollo | Prototipado, documentación técnica, Git/GitHub, pensamiento sistémico y evaluación de hipótesis. |
 
-## Identidad visual provisional
+## Proyectos
+- **OPEN-CAREER-COACH:** espacio interactivo de orientación tecnoprofesional con modelos de lenguaje. Prototipo de apoyo informativo; no sustituye el juicio profesional ni toma decisiones automatizadas por la persona. [Abrir proyecto](https://huggingface.co/spaces/papayaykware/OPEN-CAREER-COACH).
+- **GCD-EDU:** marco de diseño educativo adaptativo con modelización de estados de aprendizaje, motor de adaptación y simulación reproducible. Proyecto en desarrollo; las simulaciones no equivalen a validación en aula. [Repositorio](https://github.com/papayaykware/GCD-EDU).
+- **CPEA–TAE:** línea de investigación y desarrollo sobre arquitecturas adaptativas humano–IA y aprendizaje por excepción. Marco exploratorio con hipótesis y propuestas de evaluación. [Repositorio](https://github.com/papayaykware/Coherencia-Predictiva-Humano-IA-en-Arquitecturas-BCI-AGI-Adaptativas).
+- **METFI:** marco exploratorio sobre un modelo electromagnético toroidal de forzamiento interno. Hipótesis en desarrollo; no se presenta como teoría física validada. [Repositorio](https://github.com/papayaykware/METFI).
 
-- Dirección: científica, tecnológica, sobria y legible; evitar clichés visuales de robots, cerebros luminosos o circuitos genéricos.
-- Paleta: azul profundo #102B4E; azul tecnológico #1685D5; oro discreto #C7A45B; gris claro #F1F3F5; blanco #FFFFFF.
-- Tipografía: Montserrat para títulos e Inter para texto. Alternativas compatibles: Arial y Aptos.
-- Concepto de símbolo: monograma JC construido con geometría modular y un trazo orbital/conector. El símbolo y sus variantes deben vectorizarse y probarse en tamaños pequeños antes de aprobarse.
+## Presencia digital
+- Blog: [Papayaykware](https://papayaykware.blogspot.com/?m=1).
+- GitHub: [papayaykware](https://github.com/papayaykware).
+- X: [@papayaykware](https://x.com/papayaykware).
+- Telegram: proyecto_METFI y archivo de artículos.
 
-## Reglas de calidad y trazabilidad
+Las cifras de X y Blogger disponibles proceden de capturas de panel aportadas por el titular. Son datos históricos de panel, no auditorías independientes ni medidas de usuarios únicos. Deben fecharse y actualizarse antes de incorporarlas a una candidatura.
 
-- Separar experiencia acreditada, actividad formativa no formal, proyectos desarrollados, prototipos e hipótesis.
-- No publicar datos personales sensibles, domicilio, teléfono ni referencias privadas en repositorios públicos.
-- No presentar METFI, TAE, CPEA ni hipótesis relacionadas como resultados científicos establecidos si no existe validación independiente.
-- Cada afirmación del CV/portfolio tendrá una fuente: certificado, contrato/vida laboral, repositorio, publicación, producto demostrable o declaración explícitamente no acreditada.
-- Adaptar CV y carta a cada oportunidad; mantener una versión maestra y versiones derivadas.
+## Documentación del GEP
+- [Perfil profesional](docs/01-perfil-profesional.md)
+- [Experiencia FEM y proyecto ADGD0091](docs/02-experiencia-formativa-fem.md)
+- [Portfolio profesional](docs/03-portfolio-profesional.md)
+- [Identidad de marca](docs/04-identidad-de-marca.md)
+- [Evidencias y trazabilidad](docs/05-evidencias-y-trazabilidad.md)
+- [Historial de cambios](CHANGELOG.md)
 
+## Criterios de evidencia y publicación
+1. Diferenciar experiencia laboral, prácticas, formación superada, certificados expedidos, declaraciones del titular y proyectos exploratorios.
+2. Vincular cada afirmación relevante con una evidencia verificable o identificarla expresamente como declaración.
+3. No atribuir horas docentes acreditadas a la actividad formativa interna en las FAS.
+4. No presentar el extracto SSCE0110 como sustituto del Certificado Profesional Oficial.
+5. No afirmar expedición del certificado 5SSCG0109 mientras esté pendiente.
+6. No describir como impartida o implantada una acción formativa cuando la evidencia solo acredita diseño o preparación.
+7. No publicar DNI, domicilio, teléfonos privados, datos de alumnado, participantes o terceros.
+8. Presentar los proyectos de investigación según su estado real: hipótesis, prototipo, simulación, resultado o validación independiente.
 
+**Autor del perfil:** Francisco Javier Ciborro Granados (Javi Ciborro).  
+**GEP v3.0 · 12/12/2026**
