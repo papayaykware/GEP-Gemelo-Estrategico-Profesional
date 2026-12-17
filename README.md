@@ -124,6 +124,7 @@ Las cifras de X y Blogger disponibles proceden de capturas de panel aportadas po
 - [Portfolio profesional](docs/03-portfolio-profesional.md)
 - [Identidad de marca](docs/04-identidad-de-marca.md)
 - [Evidencias y trazabilidad](docs/05-evidencias-y-trazabilidad.md)
+- [Comunicación estratégica: Elevator Pitch](docs/06-comunicacion-elevator-pitch.md)
 - [Historial de cambios](CHANGELOG.md)
 
 ## Criterios de evidencia y publicación
