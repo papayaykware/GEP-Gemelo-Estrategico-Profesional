@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## GEP v3.1 · Comunicación estratégica — 17/12/2026
+- Añade `docs/06-comunicacion-elevator-pitch.md` con discursos profesionales y de proyectos en versiones temporales y adaptadas a distintas audiencias.
+- Incorpora navegación interna, secciones colapsables, alertas GitHub, badges, rúbrica de autoevaluación y protocolo de exposición oral.
+- Añade enlaces directos a repositorios y notebooks existentes; no se inventan DOI ni se atribuye validación científica no documentada.
+- Refuerza la trazabilidad de formación, experiencia, prácticas y estados de desarrollo de los proyectos.
+
+
 ## GEP v3.0 — 12/12/2026
 - Integra la FEM realizada en CEP Formación Acaten 2020, S.L.
 - Documenta el proyecto ADGD0091 y sus siete líneas de materiales, evaluación, gestión, orientación y Moodle 4.5.
