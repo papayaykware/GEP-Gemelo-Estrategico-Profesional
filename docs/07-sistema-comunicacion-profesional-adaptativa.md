@@ -98,7 +98,7 @@ La puntuación de pertinencia puede orientar el orden, pero nunca convertir una 
 
 ## 4. Modelo de datos de competencia y evidencia
 
-Cada registro debe incluir, como mínimo:
+La primera semilla de ocho registros está publicada en [data/competencias-evidencias.json](../data/competencias-evidencias.json). Es una base inicial orientativa, no un expediente probatorio completo. Los registros no quedan aprobados para uso externo por defecto.\n\nCada registro debe incluir, como mínimo:
 
 | Campo | Función |
 |---|---|
@@ -306,7 +306,7 @@ Los umbrales son criterios de diseño del sistema, no resultados experimentales 
 - [x] Publicar esquema inicial de datos.
 
 ### v3.2-B · Base estructurada
-- [ ] Convertir competencias y evidencias actuales en registros normalizados.
+- [x] Crear una semilla inicial de ocho registros estructurados.\n- [ ] Completar y normalizar todas las competencias y evidencias actuales.
 - [ ] Asignar identificadores estables y referencias.
 - [ ] Revisar vigencia, restricciones y permisos de publicación.
 - [ ] Validar el esquema con los registros reales.
@@ -345,7 +345,7 @@ La v3.2 convierte estos módulos en una arquitectura de entrada para comunicacio
 
 ## 15. Estado de implementación
 
-**Estado a 23/12/2026:** especificación documental y esquema inicial publicados en esta versión. La normalización completa de la base, la generación asistida integrada y las pruebas automatizadas permanecen pendientes.
+**Estado a 23/12/2026:** especificación documental, esquema JSON y semilla estructurada de ocho registros publicados. La normalización completa, la verificación documental individual, la generación asistida integrada y las pruebas automatizadas permanecen pendientes.
 
 **Responsable del perfil:** Francisco Javier Ciborro Granados · Javi Ciborro.
 
