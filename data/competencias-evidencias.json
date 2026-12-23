@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0",
+  "gep_version": "3.2",
+  "title": "Base inicial de competencias y evidencias GEP",
+  "updated_at": "2026-12-23",
+  "policy": {
+    "purpose": "Fuente estructurada inicial para el Sistema de Comunicación Profesional Adaptativa.",
+    "rule": "Los registros describen el estado documental conocido; no sustituyen los documentos probatorios originales.",
+    "external_use": "Todos los registros requieren revisión y aprobación del titular antes de incorporarse a una comunicación externa."
+  },
+  "records": [
+    {
+      "id": "GEP-GESTION-DEFENSA",
+      "competency": "Gestión administrativa, documental y de personal",
+      "area": "Gestión y coordinación",
+      "description": "Experiencia profesional declarada de veinte años en el Ministerio de Defensa (2003–2023), con funciones de gestión administrativa y documental, procedimientos de personal, elaboración de informes, coordinación y resolución de incidencias.",
+      "status": "D",
+      "evidence_refs": [
+        "../docs/01-perfil-profesional.md",
+        "../README.md"
+      ],
+      "scope": "Trayectoria profesional en el Ejército de Tierra; las funciones concretas deben ajustarse a la documentación laboral disponible para cada candidatura.",
+      "limitations": [
+        "No publicar información interna, clasificada o de terceros.",
+        "No atribuir responsabilidades o resultados cuantificados que no estén documentados.",
+        "El apoyo formativo interno no equivale a horas docentes acreditadas."
+      ],
+      "audience_tags": [
+        "administracion",
+        "gestion",
+        "coordinacion",
+        "sector-publico",
+        "recursos-humanos"
+      ],
+      "valid_from": "2003-09-29",
+      "reviewed_at": "2026-12-23",
+      "source_type": "declaracion_titular",
+      "confidentiality": "publico",
+      "approved_for_external_use": false,
+      "notes": "Registro inicial construido desde la síntesis del perfil GEP; vincular posteriormente evidencias laborales concretas."
+    },
+    {
+      "id": "GEP-FORMACION-SSCE0110",
+      "competency": "Formación docente para grados A, B y C del Sistema de Formación Profesional",
+      "area": "Formación y docencia",
+      "description": "Formación SSCE0110 de nivel 3, 420 horas, superada entre el 10/02/2026 y el 01/06/2026 según extracto de participación y resultado SCE.",
+      "status": "D",
+      "evidence_refs": [
+        "../README.md",
+        "../docs/05-evidencias-y-trazabilidad.md"
+      ],
+      "scope": "Formación superada según extracto; centro indicado en el extracto: Proyectos Empresariales Canarios, S.L.; inscripción registral indicada en GEP.",
+      "limitations": [
+        "El extracto no sustituye al Certificado Profesional Oficial.",
+        "No afirmar expedición del certificado oficial sin comprobarlo.",
+        "Verificar el documento original antes de acreditar requisitos de una convocatoria."
+      ],
+      "audience_tags": [
+        "formacion",
+        "docencia",
+        "centros-formativos",
+        "diseño-instruccional"
+      ],
+      "valid_from": "2026-02-10",
+      "reviewed_at": "2026-12-23",
+      "source_type": "documento",
+      "confidentiality": "privado",
+      "approved_for_external_use": false,
+      "notes": "Mantener la formulación exacta del estado documental."
+    },
+    {
+      "id": "GEP-FEM-ADGD0091",
+      "competency": "Diseño y preparación de recursos para acciones formativas",
+      "area": "Diseño instruccional y gestión de acciones formativas",
+      "description": "Trabajo desarrollado en la FEM en CEP Formación Acaten 2020, S.L., vinculado a ADGD0091 Inteligencia Artificial para Empresas: Transformación Digital Práctica, incluyendo estructuración de contenidos, materiales, evaluación, documentación y recursos de orientación laboral.",
+      "status": "D",
+      "evidence_refs": [
+        "../docs/02-experiencia-formativa-fem.md",
+        "../README.md"
+      ],
+      "scope": "Diseño y preparación de recursos y documentación asociados a la acción formativa.",
+      "limitations": [
+        "No afirmar impartición completa de la acción.",
+        "No afirmar implantación de todos los materiales sin evidencia.",
+        "No presentar Técnico/a en Diseño Instruccional como titulación oficial."
+      ],
+      "audience_tags": [
+        "formacion",
+        "empresas-formadoras",
+        "diseño-instruccional",
+        "ia-aplicada",
+        "e-learning"
+      ],
+      "valid_from": null,
+      "reviewed_at": "2026-12-23",
+      "source_type": "producto",
+      "confidentiality": "publico",
+      "approved_for_external_use": false,
+      "notes": "Incorporar referencias individualizadas a los materiales y productos concretos cuando se publique un inventario autorizado."
+    },
+    {
+      "id": "GEP-INCLUSION-SONSOLES",
+      "competency": "Apoyo a la orientación e inserción sociolaboral",
+      "area": "Inclusión sociolaboral",
+      "description": "Actividades prácticas de apoyo en talleres, orientación sobre vacantes y requisitos, acompañamiento en gestiones de empleo y apoyo individualizado a la búsqueda activa.",
+      "status": "D",
+      "evidence_refs": [
+        "../README.md",
+        "../docs/05-evidencias-y-trazabilidad.md"
+      ],
+      "scope": "Prácticas y actividades de apoyo en Fundación Sonsoles Soriano durante noviembre–diciembre de 2026.",
+      "limitations": [
+        "Describir como prácticas y actividades de apoyo, no como empleo independiente.",
+        "Respetar confidencialidad y privacidad de participantes.",
+        "No atribuir resultados de inserción no documentados."
+      ],
+      "audience_tags": [
+        "inclusion",
+        "orientacion-laboral",
+        "empleo-con-apoyo",
+        "entidades-sociales"
+      ],
+      "valid_from": "2026-11-01",
+      "reviewed_at": "2026-12-23",
+      "source_type": "declaracion_titular",
+      "confidentiality": "privado",
+      "approved_for_external_use": false,
+      "notes": "El certificado 5SSCG0109 constaba pendiente de expedición en la última actualización conocida; comprobar estado actual."
+    },
+    {
+      "id": "GEP-OPEN-CAREER-COACH",
+      "competency": "Prototipado de herramientas de orientación tecnoprofesional con modelos de lenguaje",
+      "area": "IA aplicada e innovación",
+      "description": "Desarrollo de OPEN-CAREER-COACH como prototipo de apoyo informativo para orientación tecnoprofesional.",
+      "status": "D",
+      "evidence_refs": [
+        "https://huggingface.co/spaces/papayaykware/OPEN-CAREER-COACH"
+      ],
+      "scope": "Prototipo publicado y accesible como demostración.",
+      "limitations": [
+        "No sustituye el juicio profesional.",
+        "No toma decisiones automatizadas por la persona.",
+        "No afirmar eficacia o impacto sin evaluación."
+      ],
+      "audience_tags": [
+        "ia-aplicada",
+        "orientacion-laboral",
+        "prototipado",
+        "innovacion"
+      ],
+      "valid_from": null,
+      "reviewed_at": "2026-12-23",
+      "source_type": "repositorio",
+      "confidentiality": "publico",
+      "approved_for_external_use": false,
+      "notes": "Revisar disponibilidad y versión del prototipo antes de incluirlo en una presentación."
+    },
+    {
+      "id": "GEP-GCD-EDU",
+      "competency": "Diseño de arquitecturas educativas adaptativas y simulación",
+      "area": "Innovación educativa",
+      "description": "Desarrollo documental y técnico de GCD-EDU, marco que explora la modelización del estado de aprendizaje, políticas de adaptación y evaluación mediante simulación.",
+      "status": "D",
+      "evidence_refs": [
+        "https://github.com/papayaykware/GCD-EDU"
+      ],
+      "scope": "Proyecto en desarrollo con especificaciones y componentes documentales y de simulación.",
+      "limitations": [
+        "La simulación no equivale a validación en aula.",
+        "No afirmar mejoras educativas demostradas sin evaluación con datos adecuados.",
+        "Distinguir componentes implementados de estructura prevista."
+      ],
+      "audience_tags": [
+        "educacion",
+        "ia-educativa",
+        "investigacion-aplicada",
+        "adaptacion"
+      ],
+      "valid_from": null,
+      "reviewed_at": "2026-12-23",
+      "source_type": "repositorio",
+      "confidentiality": "publico",
+      "approved_for_external_use": false,
+      "notes": "Consultar el estado real de módulos, pruebas y notebooks antes de describirlos como implementados."
+    },
+    {
+      "id": "GEP-CPEA-TAE",
+      "competency": "Formulación de marcos exploratorios de adaptación humano–IA",
+      "area": "Investigación y desarrollo",
+      "description": "Línea de investigación conceptual CPEA–TAE sobre coherencia predictiva, aprendizaje por excepción y arquitecturas adaptativas humano–IA.",
+      "status": "H",
+      "evidence_refs": [
+        "https://github.com/papayaykware/Coherencia-Predictiva-Humano-IA-en-Arquitecturas-BCI-AGI-Adaptativas"
+      ],
+      "scope": "Marco exploratorio, hipótesis, especificaciones y propuestas de evaluación.",
+      "limitations": [
+        "No presentar como teoría validada.",
+        "No afirmar conciencia artificial ni eficacia adaptativa demostradas.",
+        "Separar propuestas, simulaciones, código y resultados experimentales."
+      ],
+      "audience_tags": [
+        "investigacion",
+        "ia",
+        "neurociencia-computacional",
+        "sistemas-adaptativos"
+      ],
+      "valid_from": null,
+      "reviewed_at": "2026-12-23",
+      "source_type": "hipotesis",
+      "confidentiality": "publico",
+      "approved_for_external_use": false,
+      "notes": "Las afirmaciones deben vincularse a una versión y artefacto concretos del repositorio."
+    },
+    {
+      "id": "GEP-METFI",
+      "competency": "Modelización conceptual sistémica de fenómenos electromagnéticos terrestres",
+      "area": "Investigación exploratoria",
+      "description": "Desarrollo de METFI como marco conceptual exploratorio sobre modelización electromagnética terrestre y dinámica sistémica.",
+      "status": "H",
+      "evidence_refs": [
+        "https://github.com/papayaykware/METFI"
+      ],
+      "scope": "Marco conceptual e hipótesis en desarrollo.",
+      "limitations": [
+        "No presentar como teoría física validada.",
+        "Distinguir mecanismos físicos establecidos de hipótesis específicas del modelo.",
+        "No atribuir validación independiente a la existencia del repositorio."
+      ],
+      "audience_tags": [
+        "investigacion",
+        "modelizacion",
+        "fisica",
+        "analisis-sistemico"
+      ],
+      "valid_from": null,
+      "reviewed_at": "2026-12-23",
+      "source_type": "hipotesis",
+      "confidentiality": "publico",
+      "approved_for_external_use": false,
+      "notes": "La comunicación debe describir con precisión el carácter exploratorio y los límites empíricos del marco."
+    }
+  ]
+}
