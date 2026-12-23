@@ -126,12 +126,12 @@ Las cifras de X y Blogger disponibles proceden de capturas de panel aportadas po
 - [Evidencias y trazabilidad](docs/05-evidencias-y-trazabilidad.md)
 - [Comunicación estratégica: Elevator Pitch](docs/06-comunicacion-elevator-pitch.md)
 - [Sistema de Comunicación Profesional Adaptativa (SCPA)](docs/07-sistema-comunicacion-profesional-adaptativa.md)
-- [Esquema de datos de competencias y evidencias](schemas/competencia-evidencia.schema.json)
+- [Esquema de datos de competencias y evidencias](schemas/competencia-evidencia.schema.json)\n- [Base inicial de competencias y evidencias](data/competencias-evidencias.json)
 - [Historial de cambios](CHANGELOG.md)
 
 ### GEP v3.2 · Comunicación profesional adaptativa
 
-El módulo SCPA define cómo transformar la base documental del GEP en presentaciones, cartas de motivación, preparación de entrevistas y propuestas de colaboración. La selección de afirmaciones conserva la trazabilidad y exige revisión humana antes del uso externo. La v3.2 publica la especificación y el esquema de datos; la normalización completa y la generación integrada permanecen en desarrollo.
+El módulo SCPA define cómo transformar la base documental del GEP en presentaciones, cartas de motivación, preparación de entrevistas y propuestas de colaboración. La selección de afirmaciones conserva la trazabilidad y exige revisión humana antes del uso externo. La v3.2 publica la especificación, el esquema de datos y una semilla inicial de ocho registros; la normalización completa, la verificación individual y la generación integrada permanecen en desarrollo.
 
 ## Criterios de evidencia y publicación
 1. Diferenciar experiencia laboral, prácticas, formación superada, certificados expedidos, declaraciones del titular y proyectos exploratorios.
