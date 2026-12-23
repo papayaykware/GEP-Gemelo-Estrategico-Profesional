@@ -1,6 +1,6 @@
 # GEP — Gemelo Estratégico Profesional
 
-**Javi Ciborro · Versión 3.0 · 12/12/2026**
+**Javi Ciborro · Versión 3.2 · 23/12/2026**
 
 > Aprender · Investigar · Crear · Compartir
 
@@ -125,7 +125,13 @@ Las cifras de X y Blogger disponibles proceden de capturas de panel aportadas po
 - [Identidad de marca](docs/04-identidad-de-marca.md)
 - [Evidencias y trazabilidad](docs/05-evidencias-y-trazabilidad.md)
 - [Comunicación estratégica: Elevator Pitch](docs/06-comunicacion-elevator-pitch.md)
+- [Sistema de Comunicación Profesional Adaptativa (SCPA)](docs/07-sistema-comunicacion-profesional-adaptativa.md)
+- [Esquema de datos de competencias y evidencias](schemas/competencia-evidencia.schema.json)
 - [Historial de cambios](CHANGELOG.md)
+
+### GEP v3.2 · Comunicación profesional adaptativa
+
+El módulo SCPA define cómo transformar la base documental del GEP en presentaciones, cartas de motivación, preparación de entrevistas y propuestas de colaboración. La selección de afirmaciones conserva la trazabilidad y exige revisión humana antes del uso externo. La v3.2 publica la especificación y el esquema de datos; la normalización completa y la generación integrada permanecen en desarrollo.
 
 ## Criterios de evidencia y publicación
 1. Diferenciar experiencia laboral, prácticas, formación superada, certificados expedidos, declaraciones del titular y proyectos exploratorios.
