@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## GEP v3.2 · Sistema de Comunicación Profesional Adaptativa — 23/12/2026
+- Define la arquitectura SCPA para generar presentaciones, cartas de motivación, preparación de entrevistas y propuestas de colaboración desde una base documental común.
+- Establece el modelo de competencias y evidencias, los estados V/D/I/H, la adaptación contextual, la trazabilidad por afirmación y la revisión humana obligatoria.
+- Añade `docs/07-sistema-comunicacion-profesional-adaptativa.md` y `schemas/competencia-evidencia.schema.json`.
+- Actualiza el README y explicita que esta entrega es una especificación documental; la normalización completa y la generación integrada siguen pendientes.
+
+
 ## GEP v3.1 · Comunicación estratégica — 17/12/2026
 - Añade `docs/06-comunicacion-elevator-pitch.md` con discursos profesionales y de proyectos en versiones temporales y adaptadas a distintas audiencias.
 - Incorpora navegación interna, secciones colapsables, alertas GitHub, badges, rúbrica de autoevaluación y protocolo de exposición oral.
