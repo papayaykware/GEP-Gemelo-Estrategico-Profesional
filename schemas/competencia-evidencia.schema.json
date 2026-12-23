@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/papayaykware/GEP-Gemelo-Estrategico-Profesional/blob/main/schemas/competencia-evidencia.schema.json",
+  "title": "GEP Competencia y evidencia",
+  "description": "Registro estructurado para vincular competencias profesionales con evidencias, alcance, límites y contextos de comunicación.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "competency",
+    "area",
+    "description",
+    "status",
+    "evidence_refs",
+    "scope",
+    "limitations",
+    "reviewed_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^GEP-[A-Z0-9-]+$",
+      "description": "Identificador estable del registro."
+    },
+    "competency": {
+      "type": "string",
+      "minLength": 2
+    },
+    "area": {
+      "type": "string",
+      "minLength": 2
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "V",
+        "D",
+        "I",
+        "H"
+      ],
+      "description": "V=verificado; D=desarrollado; I=inferido; H=hipótesis."
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 3
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "audience_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "valid_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "documento",
+        "producto",
+        "repositorio",
+        "declaracion_titular",
+        "observacion",
+        "inferencia",
+        "hipotesis"
+      ]
+    },
+    "confidentiality": {
+      "type": "string",
+      "enum": [
+        "publico",
+        "privado",
+        "restringido"
+      ],
+      "default": "privado"
+    },
+    "approved_for_external_use": {
+      "type": "boolean",
+      "default": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
