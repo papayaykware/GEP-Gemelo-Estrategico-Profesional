@@ -64,7 +64,7 @@
       "valid_from": "2026-02-10",
       "reviewed_at": "2026-12-23",
       "source_type": "documento",
-      "confidentiality": "privado",
+      "confidentiality": "publico",
       "approved_for_external_use": false,
       "notes": "Mantener la formulación exacta del estado documental."
     },
@@ -123,7 +123,7 @@
       "valid_from": "2026-11-01",
       "reviewed_at": "2026-12-23",
       "source_type": "declaracion_titular",
-      "confidentiality": "privado",
+      "confidentiality": "publico",
       "approved_for_external_use": false,
       "notes": "El certificado 5SSCG0109 constaba pendiente de expedición en la última actualización conocida; comprobar estado actual."
     },
