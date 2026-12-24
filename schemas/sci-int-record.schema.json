@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SCI-INT source record",
+  "type": "object",
+  "required": [
+    "id",
+    "captured_at",
+    "source_type",
+    "title",
+    "url",
+    "evidence_code",
+    "priority",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^SCI-[0-9]{3,}$"
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "journal_article",
+        "review",
+        "preprint",
+        "social_post",
+        "repository",
+        "technical_document",
+        "other"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1900,
+      "maximum": 2100
+    },
+    "doi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "pmid": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "system": {
+      "type": "string"
+    },
+    "evidence_code": {
+      "type": "string",
+      "enum": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ]
+    },
+    "claim_supported": {
+      "type": "string"
+    },
+    "claim_not_supported": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "corpus_links": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "CAPTURADO",
+        "IDENTIFICADO",
+        "CONTRASTADO",
+        "INTEGRADO",
+        "EN_DESARROLLO",
+        "PUBLICADO",
+        "ARCHIVADO"
+      ]
+    },
+    "next_action": {
+      "type": "string"
+    },
+    "review_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "output_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    }
+  },
+  "additionalProperties": false
+}
