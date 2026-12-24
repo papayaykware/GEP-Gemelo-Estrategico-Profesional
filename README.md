@@ -145,3 +145,12 @@ El módulo SCPA define cómo transformar la base documental del GEP en presentac
 
 **Autor del perfil:** Francisco Javier Ciborro Granados (Javi Ciborro).  
 **GEP v3.0 · 12/12/2026**
+
+
+## GEP Control Tower · SCI-INT v1.0 y CPEA–TAE MEI-1 v0.1
+
+- [SCI-INT: inteligencia científica y gestión de contenidos](docs/09-GEP-Control-Tower-SCI-INT-v1.md)
+- [MEI-1: Memoria Estructural Invariante](docs/08-CPEA-TAE-MEI-1-memoria-estructural-invariante.md)
+- [Esquema JSON de registros SCI-INT](schemas/sci-int-record.schema.json)
+
+SCI-INT establece el flujo PLE→captura→identificación→contraste→integración→priorización→publicación. MEI-1 define una propuesta falsable para medir continuidad funcional entre versiones de modelos con representaciones cambiantes. Ambos documentos son especificaciones de trabajo; no equivalen a validación experimental de sus hipótesis.
