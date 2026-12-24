@@ -1,3 +1,10 @@
+## GEP Control Tower v1.1 · SCI-INT v1.0 + CPEA–TAE MEI-1 v0.1 — 24/12/2026
+- Incorpora el flujo de inteligencia científica SCI-INT para convertir entradas del PLE en registros contrastados, trazables y priorizados.
+- Añade esquema JSON para normalizar registros científicos.
+- Incorpora MEI-1 como propuesta conceptual y protocolo computacional para evaluar continuidad funcional bajo deriva representacional y actualizaciones de modelo.
+- Distingue evidencia experimental, modelos computacionales, hipótesis y analogías; no equipara mecanismos biológicos y artificiales.
+- El libro de control se actualiza en una versión XLSX separada; la sincronización con Google Drive/Sheets requiere importar o sustituir manualmente el archivo, ya que no hay conector de Sheets disponible en esta sesión.
+
 # Historial de cambios
 
 ## GEP v3.2 · Sistema de Comunicación Profesional Adaptativa — 23/12/2026
